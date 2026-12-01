@@ -1,127 +1,145 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ATLAS - Oficina de Administración</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2f1f0">
+  <meta name="description" content="Atlas administra condominios con claridad, presencia en terreno y foco en las personas. Solicita una evaluación gratuita.">
+  <title>Atlas Administración | Comunidades vibrantes</title>
+  <link rel="icon" href="assets/isologo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--paper:#f2f1f0;--ink:#1d2f47;--body:#526579;--accent:#35aee6;--accent-hover:#57c1ee;--accent-border:#1689b8;--soft:#e3edf2}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",Arial,sans-serif}a{color:var(--ink);text-decoration:none}a:hover{color:#111}button{font:inherit}.hero{position:relative;min-height:100svh;overflow:hidden;background:var(--paper);isolation:isolate}.hero:before{content:"";position:absolute;z-index:-2;inset:0 0 0 auto;width:68%;background:linear-gradient(90deg,rgba(242,241,240,.12),rgba(29,47,71,.08)),url("assets/edificio.jpg") center/cover no-repeat}.hero-video{position:absolute;z-index:-1;top:0;right:-20%;width:99%;height:auto;max-height:100%;object-fit:contain;pointer-events:none;opacity:.42;mix-blend-mode:multiply}.hero-scrim{position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,var(--paper) 0%,var(--paper) 48%,rgba(242,241,240,.88) 68%,rgba(242,241,240,.24) 100%);pointer-events:none}.nav{position:relative;display:flex;align-items:center;flex-wrap:wrap;gap:clamp(20px,5vw,56px);padding:clamp(20px,3vw,38px) clamp(20px,4vw,48px) 0}.brand{display:flex;align-items:center;gap:10px;margin-right:auto;white-space:nowrap}.brand img{width:38px;height:38px}.brand strong{font-size:clamp(22px,5vw,30px);font-weight:700;letter-spacing:-.5px}.links{display:flex;align-items:center;gap:34px}.links a{font-size:clamp(12px,2.4vw,15px);font-weight:700;letter-spacing:.06em;white-space:nowrap}.contact-link,.cta{display:inline-flex;align-items:center;justify-content:center;gap:12px;clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,12px 100%,0 calc(100% - 12px));text-transform:uppercase;font-weight:700;letter-spacing:.12em;transition:background .2s,box-shadow .2s,transform .2s}.contact-link{padding:14px 22px;color:white;background:var(--ink);font-size:13px}.contact-link:hover{color:white;background:#294763;transform:translateY(-1px)}.contact-link svg{width:17px;height:13px;fill:none;stroke:currentColor;stroke-width:1.4}.menu-toggle{display:none;width:42px;height:42px;border:0;background:var(--ink);color:white;cursor:pointer;clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,10px 100%,0 calc(100% - 10px));align-items:center;justify-content:center}.bars{display:grid;gap:5px}.bars i{width:22px;height:2px;background:white;display:block}.hero-content{padding:min(clamp(40px,9vw,120px),9vh) 20px min(clamp(24px,4vw,44px),5vh) clamp(20px,9vw,118px)}h1,h2,h3{font-family:Manrope,"DM Sans",sans-serif;font-weight:700;letter-spacing:-.045em;line-height:1.08;margin:0}h1{font-size:min(clamp(3rem,6.2vw,5.5rem),9.2vh)}.stair{display:block}.stair.indent{margin-left:min(238px,28vw)}.stair.accent{color:var(--accent)}.hero-content p{max-width:530px;color:var(--body);font-size:clamp(14px,1.5vw,17px);line-height:1.65;margin:30px 0 0 min(238px,28vw)}.cta{margin:26px 0 0 calc(clamp(20px,9vw,118px) + min(238px,28vw));padding:18px 28px;background:var(--accent);border:1px solid var(--accent-border);color:var(--ink);font-size:clamp(13px,2.2vw,16px);box-shadow:0 0 0 1px rgba(53,174,230,.25),0 10px 30px -12px rgba(15,130,172,.55)}.cta:after{content:"";width:22px;height:1px;background:currentColor;transition:width .2s}.cta:hover{background:var(--accent-hover);color:var(--ink);box-shadow:0 0 0 2px rgba(53,174,230,.32),0 12px 32px -10px rgba(15,130,172,.68);transform:translateY(-2px)}.cta:hover:after{width:30px}
+    .about{display:flex;flex-wrap:wrap;align-items:center;gap:40px;padding:clamp(60px,10vw,140px) 0 clamp(30px,5vw,70px) clamp(20px,9vw,118px);background:linear-gradient(180deg,var(--paper) 0%,#f7f6f8 18%,#f7f6f8 100%);overflow:hidden}.about-copy{flex:1 1 420px;min-width:300px;padding-right:24px}.about h2{font-size:clamp(34px,6.5vw,72px)}.about h2 .indent{display:block;margin-left:min(160px,18vw);color:var(--accent)}.about-copy p{max-width:520px;margin:32px 0 0 min(160px,18vw);font-size:clamp(14px,1.6vw,17px);line-height:1.7;color:var(--body)}.about-copy .cta{margin:36px 0 0 min(160px,18vw)}.about-media{position:relative;display:flex;justify-content:flex-end;flex:1 1 360px;min-width:280px;align-self:stretch;min-height:360px}.about-video{display:block;width:100%;max-width:644px;height:100%;min-height:360px;max-height:560px;object-fit:cover;object-position:center;background:#cad9df}.video-tint{position:absolute;top:0;right:0;width:100%;max-width:644px;height:100%;min-height:360px;max-height:560px;background:var(--accent);mix-blend-mode:hue;pointer-events:none;z-index:1}.about-media:after{content:"Atlas · administración de condominios";position:absolute;right:24px;bottom:24px;color:white;font-size:clamp(12px,1.5vw,16px);font-weight:700;letter-spacing:.08em;text-transform:uppercase;text-shadow:0 2px 12px rgba(0,0,0,.4);z-index:2}
+    @media(max-width:700px){.hero:before{inset:0;background-position:center;background-size:cover;opacity:.3}.hero-video{top:0;left:-12%;right:auto;width:119%;max-height:none;opacity:.32}.hero-scrim{display:none}.nav{gap:12px}.links,.contact-link{display:none}.menu-toggle{display:flex}.nav.open .links{display:flex;position:absolute;z-index:5;top:calc(100% + 12px);left:20px;right:20px;padding:22px;background:#1a1c1e;flex-direction:column;align-items:flex-start;gap:18px}.nav.open .links a{color:white;font-size:14px}.hero-content{margin-top:clamp(240px,67vw,360px);padding:0 20px 28px}.hero h1{font-size:clamp(34px,10vw,56px)}.stair.indent{margin-left:min(150px,25vw)}.hero-content p{margin:25px 0 0 min(60px,10vw);font-size:14px}.hero-content .cta{margin:26px 0 0 min(60px,10vw)}.about{padding:70px 0 35px 20px;gap:30px}.about-copy{min-width:0;padding-right:20px}.about h2{font-size:clamp(34px,10vw,56px)}.about h2 .indent{margin-left:min(110px,18vw)}.about-copy p{margin:25px 20px 0 min(60px,10vw)}.about-copy .cta{margin:28px 20px 0 min(60px,10vw)}.about-media{min-height:300px;min-width:100%;margin-left:0}.about-video,.video-tint{min-height:300px}.about-media:after{right:20px;bottom:18px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  </style>
+  <style>
+    .extra{padding:clamp(70px,9vw,118px) clamp(22px,8vw,110px)}
+    .eyebrow{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-border);margin-bottom:16px}
+    .extra h2{font-size:clamp(32px,5vw,62px);max-width:800px}
+    .intro{max-width:660px;color:var(--body);font:400 clamp(15px,1.7vw,18px)/1.75 "DM Sans",Arial,sans-serif;margin:22px 0 0}
+    .about-follow{background:#f7f6f8}.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:42px}
+    .info-card{padding:26px;background:rgba(255,255,255,.82);border:1px solid rgba(29,47,71,.12);border-top:4px solid var(--accent);min-height:205px}
+    .info-card .symbol{font-size:26px;color:var(--accent-border)}.info-card h3{font-size:19px;margin:22px 0 10px;letter-spacing:.02em}
+    .info-card p,.step p{font:400 15px/1.7 "DM Sans",Arial,sans-serif;color:var(--body);margin:0}
+    .method-section{background:var(--ink);color:white}.method-section .eyebrow,.contact-section .eyebrow{color:#69c8ee}.method-section .intro,.contact-section .intro{color:#d2dce4}
+    .steps{margin:38px 0 0;border-top:1px solid rgba(255,255,255,.22);max-width:850px}.step{display:grid;grid-template-columns:68px 1fr;gap:18px;padding:22px 0;border-bottom:1px solid rgba(255,255,255,.22)}
+    .step b{font-size:25px;color:#66c8ee}.step h3{font-size:19px;margin:3px 0 8px;letter-spacing:.02em}.step p{color:#d2dce4}
+    .service-section{background:#e4eff3}.service-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:center}.service-image{min-height:450px;height:100%;background:linear-gradient(0deg,rgba(29,47,71,.28),transparent),url("assets/conserjeria.png") center/cover no-repeat}
+    .service-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px}.service-item{display:flex;gap:10px;align-items:flex-start;background:rgba(255,255,255,.75);padding:13px;font:700 14px/1.45 "DM Sans",Arial,sans-serif;color:var(--ink)}.service-item i{font-style:normal;color:var(--accent-border)}
+    .audit-layout{display:grid;grid-template-columns:.85fr 1.15fr;gap:48px;align-items:center}.audit-card{background:white;border:1px solid #dce5e8;padding:26px}.audit-row{display:flex;justify-content:space-between;gap:20px;padding:17px 0;border-bottom:1px solid #dce5e8;font:700 14px "DM Sans",Arial,sans-serif}.audit-row:last-child{border:0}.audit-row span{color:var(--body);font-weight:400;text-align:right}
+    .team-section{background:#e6f0f3}.team-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:38px}.team-card{display:grid;grid-template-columns:140px 1fr;align-items:center;gap:20px;padding:20px;background:white;border:1px solid #d5e1e6}.team-card img{width:140px;height:165px;object-fit:cover}.team-card small{font-size:11px;color:var(--accent-border);font-weight:700;letter-spacing:.12em;text-transform:uppercase}.team-card h3{font-size:20px;margin:8px 0}.team-card p{font:400 15px/1.7 "DM Sans",Arial,sans-serif;color:var(--body);margin:0}
+    .contact-section{background:var(--ink);color:white}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:36px}.contact-option{padding:20px 22px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);color:white;font:700 16px "DM Sans",Arial,sans-serif}.contact-option small{display:block;margin-top:7px;color:#c6d6e0;font-weight:400}
+    .site-footer{display:flex;justify-content:space-between;gap:20px;padding:22px clamp(22px,8vw,110px);background:#13283d;color:#c6d6e0;font:12px "DM Sans",Arial,sans-serif}
+    @media(max-width:700px){.extra{padding:70px 22px}.card-grid,.team-grid{grid-template-columns:1fr}.service-layout,.audit-layout{grid-template-columns:1fr;gap:26px}.service-image{min-height:300px}.service-grid{grid-template-columns:1fr}.team-card{grid-template-columns:100px 1fr;gap:14px;padding:14px}.team-card img{width:100px;height:125px}.contact-grid{grid-template-columns:1fr}.step{grid-template-columns:42px 1fr}.site-footer{flex-direction:column}.about-follow{padding-top:60px}}
+  </style>
 </head>
 <body>
-
-    <main>
-        <!-- La barra de navegación se mueve fuera de #inicio para que sea sticky en toda la página -->
-            <nav class="navbar">
-                <div class="navbar-inner-container"> <!-- Nuevo contenedor para la forma y el contenido -->
-                    <a href="index.html" class="nav-logo-link"> <!-- El logo siempre visible -->
-                        <img src="/images/Isologo.svg" alt="Logo ATLAS en Nav" class="nav-logo">ATLAS Administración
-                    </a>
-                    <div class="nav-right-items"> <!-- Nuevo contenedor para los enlaces y la hamburguesa -->
-                        <div class="nav-links">
-                            <a href="#quienes-somos">¿Quiénes somos?</a>
-                            <a href="#servicios">Nuestros servicios</a>
-                            <a href="#contacto">Contacto</a>
-                        </div>
-                        <a href="btpc.html" class="nav-red-link">ATLASRed</a>
-                        <div class="hamburger">☰</div>
-                    </div>
-                </div>
-            </nav>
-            
-        <section id="inicio">
-            <div class="center-content">
-                <img src="/images/Isologo.svg" alt="Logo Principal ATLAS" class="main-logo">
-                <p class="logo-subtitle">oficina de administración</p>
-                <h1 class="main-slogan">Construimos comunidades<br><strong class="vibrantes">VIBRANTES</strong></h1>
-            </div>
-            
-            <div class="image-container">
-                <div class="image-box top-image"></div>
-                <div class="image-box bottom-image"></div>
-            </div>
-
-        </section>
-
-        <section id="quienes-somos">
-            <div class="container">
-                <h2>¿Quiénes somos?</h2>
-                <p class="subtitle">Jóvenes profesionales con experiencia en industria, investigación y administración.</p>
-                
-                <div class="team-grid">
-                    <div class="team-member">
-                        <img src="/images/orlando.webp" alt="Orlando Ramírez">
-                        <h3>Orlando Ramírez</h3>
-                        <p>Administrador General</p>
-                    </div>
-                    <div class="team-member">
-                        <img src="/images/nicolas.webp" alt="Nicolás Landaeta">
-                        <h3>Nicolás Landaeta</h3>
-                        <p>Jefe de Operaciones</p>
-                    </div>
-                </div>
-
-                <div class="columns-container">
-                    <div class="column">
-                        <h3>Nuestro Compromiso</h3>
-                        <h4>Visión</h4>
-                        <p>Ser referentes nacionales en buenas prácticas administrativas y generar plusvalía para nuestras comunidades.</p>
-                        <h4>Misión</h4>
-                        <p>Administrar con integridad, transparencia y compromiso para alcanzar nuestro estándar de excelencia.</p>
-                    </div>
-                    <div class="column">
-                        <h3>¿Por qué ATLAS?</h3>
-                        <ul>
-                            <li><strong>Conciencia Social:</strong> Escuchamos activamente las necesidades de los vecinos y actuamos con compromiso ético.</li>
-                            <li><strong>Excelencia Garantizada:</strong> Digitalización y optimización de procesos con profesionales certificados.</li>
-                            <li><strong>Proyección y Crecimiento:</strong> Somos imanes de oportunidades y desarrollamos proyectos que los cristalizan.</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="servicios">
-            <div class="container">
-                <h2>Nuestros Servicios</h2>
-                <div class="services-grid">
-                    <div class="service-item">Mediación y participación activa.</div>
-                    <div class="service-item">Planificación estratégica de operaciones.</div>
-                    <div class="service-item">Canales de comunicación funcionales.</div>
-                    <div class="service-item">Documentación 100% auditable.</div>
-                </div>
-                <div class="audit-section">
-                    <h3>Auditoría de Documentos</h3>
-                    <p>La carpeta de administración es el núcleo de nuestro servicio. Revisamos cada documento exigido por la ley 21.442 y creamos un respaldo digital auditable para una gestión clara.</p>
-                </div>
-            </div>
-        </section>
-
-        <section id="contacto">
-            <div class="container">
-                <h2>Contacto</h2>
-                <p>¿Tienes alguna pregunta? ¡Escríbenos!</p>
-                <form class="contact-form">
-                    <label for="name" class="visually-hidden">Tu Nombre</label>
-                    <input type="text" id="name" name="name" placeholder="Tu Nombre" required>
-                    <label for="email" class="visually-hidden">Tu Correo Electrónico</label>
-                    <input type="email" id="email" name="email" placeholder="Tu Correo Electrónico" required>
-                    <label for="message" class="visually-hidden">Tu Mensaje</label>
-                    <textarea id="message" name="message" rows="5" placeholder="Tu Mensaje" required></textarea>
-                    <button type="submit">Enviar Mensaje</button>
-                </form>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <div class="container">
-            <p>&copy; 2025 ATLAS Administración. Todos los derechos reservados.</p>
+  <section class="hero" id="inicio" aria-label="Presentación de Atlas">
+    <video class="hero-video" autoplay muted loop playsinline preload="auto" poster="assets/edificio.jpg" aria-hidden="true">
+      <source src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260823_050407_500d0339-ab28-41c1-9688-132a74a3b5aa.mp4" type="video/mp4">
+    </video>
+    <div class="hero-scrim"></div>
+    <nav class="nav" aria-label="Navegación principal">
+      <a class="brand" href="#inicio" aria-label="Atlas Administración, inicio"><img src="assets/isologo.svg" alt=""><strong>atlas</strong></a>
+      <div class="links"><a href="#inicio">INICIO</a><a href="#nosotros">NOSOTROS</a><a href="#servicios">SERVICIOS</a><a href="#equipo">EQUIPO</a><a href="#contacto">CONTACTO</a></div>
+      <a class="contact-link" href="https://wa.me/56990916039" target="_blank" rel="noopener">
+        <svg viewBox="0 0 17 13" aria-hidden="true"><rect x=".8" y=".8" width="15.4" height="11.4" rx="1.4"/><path d="m1.5 2 7 5.2L15.5 2"/></svg>Hablemos
+      </a>
+      <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false"><span class="bars"><i></i><i></i><i></i></span></button>
+    </nav>
+    <div class="hero-content">
+      <h1><span class="stair">Comunidades</span><span class="stair">que</span><span class="stair">crecen</span><span class="stair indent">con</span><span class="stair indent">gestión</span><span class="stair indent accent">transparente</span></h1>
+      <p>Administramos condominios con cuentas claras, operación presente y una mirada puesta en las personas que comparten cada espacio.</p>
+      <a class="cta" href="https://wa.me/56990916039?text=Hola%20Atlas%2C%20quisiera%20solicitar%20una%20evaluaci%C3%B3n%20gratuita%20para%20mi%20comunidad." target="_blank" rel="noopener">Solicitar evaluación</a>
+    </div>
+  </section>
+  <section class="about" id="nosotros" aria-labelledby="about-title">
+    <div class="about-copy">
+      <h2 id="about-title">Cuidar<span class="indent">la comunidad</span></h2>
+      <p>En Atlas coordinamos la gestión financiera y administrativa, el trabajo en terreno y los espacios de participación. Así, cada comité puede tomar decisiones informadas y cada comunidad avanzar con confianza.</p>
+      <a class="cta" href="mailto:hola@atlasadmin.cl?subject=Evaluaci%C3%B3n%20gratuita%20para%20mi%20comunidad">Conversemos</a>
+    </div>
+    <div class="about-media" aria-label="Atlas trabaja junto a cada comunidad">
+      <video class="about-video" autoplay muted loop playsinline preload="auto" poster="assets/conserjeria.png" aria-hidden="true">
+        <source src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260823_063501_2e2c8971-de1e-473a-8611-a0c9ae7ee186.mp4" type="video/mp4">
+      </video>
+      <div class="video-tint"></div>
+    </div>
+  </section>
+  <section class="extra about-follow" id="enfoque">
+    <div class="eyebrow">Una administración más humana</div>
+    <h2>La gestión diaria también construye comunidad.</h2>
+    <p class="intro">Una buena administración cuida los espacios, ordena la operación y crea instancias para que las personas puedan participar y ponerse de acuerdo.</p>
+    <div class="card-grid">
+      <article class="info-card"><div class="symbol">↗</div><h3>Orden para decidir</h3><p>Documentación y cifras comprensibles, con seguimiento a compromisos, gastos y necesidades de la comunidad.</p></article>
+      <article class="info-card"><div class="symbol">⌂</div><h3>Continuidad operativa</h3><p>Mantenciones planificadas, proveedores acompañados y un equipo preparado para responder con criterio.</p></article>
+      <article class="info-card"><div class="symbol">♡</div><h3>Vínculos que suman</h3><p>Espacios de conversación, mediación y actividades que promueven respeto, integración y bienestar colectivo.</p></article>
+    </div>
+  </section>
+  <section class="extra method-section" id="metodo">
+    <div class="eyebrow">De la información a la acción</div><h2>Un método claro para que nada quede en el aire.</h2>
+    <p class="intro">Trabajamos junto al comité con acuerdos, prioridades y responsabilidades visibles.</p>
+    <div class="steps">
+      <article class="step"><b>01</b><div><h3>Escuchamos y revisamos</h3><p>Conocemos la comunidad, sus documentos y sus prioridades. Identificamos necesidades operativas, financieras y de convivencia.</p></div></article>
+      <article class="step"><b>02</b><div><h3>Acordamos un plan de trabajo</h3><p>Definimos objetivos, frecuencia de reuniones y un calendario de mantenciones, rendiciones y espacios con residentes.</p></div></article>
+      <article class="step"><b>03</b><div><h3>Coordinamos y estamos presentes</h3><p>Supervisamos proveedores y equipos, atendemos requerimientos y hacemos seguimiento directo en terreno.</p></div></article>
+      <article class="step"><b>04</b><div><h3>Informamos y mejoramos</h3><p>Compartimos avances y rendiciones en lenguaje claro. Revisamos lo realizado y ajustamos las prioridades con el comité.</p></div></article>
+    </div>
+  </section>
+  <section class="extra service-section" id="servicios">
+    <div class="service-layout"><div class="service-image" role="img" aria-label="Atención cercana en la conserjería de un edificio"></div>
+      <div><div class="eyebrow">Qué hacemos</div><h2>Una gestión completa para el día a día y lo que viene.</h2>
+        <p class="intro">Integramos las tareas administrativas, laborales y operativas con una gestión activa de la convivencia y el patrimonio común.</p>
+        <div class="service-grid">
+          <div class="service-item"><i>✓</i>Gestión administrativa y financiera</div><div class="service-item"><i>✓</i>Revisión de gastos y fondos</div>
+          <div class="service-item"><i>✓</i>Coordinación laboral y de personal</div><div class="service-item"><i>✓</i>Supervisión de mantenciones y proveedores</div>
+          <div class="service-item"><i>✓</i>Asambleas, actas y seguimiento de acuerdos</div><div class="service-item"><i>✓</i>Orientación sobre copropiedad</div>
+          <div class="service-item"><i>✓</i>Capacitación y bienestar de equipos</div><div class="service-item"><i>✓</i>Mediación y actividades comunitarias</div>
         </div>
-    </footer>
-
-    <script src="script.js"></script>
+      </div>
+    </div>
+  </section>
+  <section class="extra audit-section">
+    <div class="audit-layout"><div><div class="eyebrow">Cuentas claras y trazables</div><h2>Decisiones mejor informadas.</h2>
+      <p class="intro">La transparencia no es solo ordenar comprobantes. También es explicar las decisiones y hacer seguimiento a lo acordado.</p>
+      <p class="intro">Diseñamos instancias y reportes que permiten al comité entender cómo está la comunidad y qué pasos siguen.</p>
+      </div><div class="audit-card"><h3>Información para una buena gestión</h3>
+        <div class="audit-row">Revisión interna<span>Obligaciones, documentos y operación</span></div>
+        <div class="audit-row">Análisis financiero<span>Ingresos, gastos, fondos y proyecciones</span></div>
+        <div class="audit-row">Rendición periódica<span>Avances y decisiones socializados</span></div>
+        <div class="audit-row">Comunidad informada<span>Asambleas y sesiones planificadas</span></div>
+        <p class="intro" style="font-size:13px">El alcance y la frecuencia se definen según las necesidades de cada comunidad.</p>
+      </div></div>
+  </section>
+  <section class="extra team-section" id="equipo">
+    <div class="eyebrow">Las personas detrás de Atlas</div><h2>Cercanía para conversar. Criterio para resolver.</h2>
+    <p class="intro">Un equipo que combina administración inmobiliaria, operación y herramientas digitales para sostener una gestión consistente.</p>
+    <div class="team-grid">
+      <article class="team-card"><img src="assets/orlando.png" alt="Orlando Ramírez"><div><small>Administración inmobiliaria</small><h3>Orlando Ramírez</h3><p>Gestión financiera y administrativa, rendición de cuentas, mediación vecinal y proyectos para la comunidad.</p></div></article>
+      <article class="team-card"><img src="assets/nicolas.png" alt="Nicolás Landaeta"><div><small>Operaciones y tecnología</small><h3>Nicolás Landaeta</h3><p>Seguimiento de contratos y mantenciones, evaluación de proveedores y herramientas para una operación ordenada.</p></div></article>
+    </div>
+  </section>
+  <section class="extra contact-section" id="contacto">
+    <div class="eyebrow">Empecemos por escuchar</div><h2>Su comunidad merece una administración a su medida.</h2>
+    <p class="intro">Cuéntenos qué necesita. Revisaremos los antecedentes y prepararemos una evaluación sin costo. Para una primera revisión, ayudan las últimas liquidaciones de gastos comunes y una descripción de los requerimientos vigentes.</p>
+    <div class="contact-grid"><a class="contact-option" href="mailto:hola@atlasadmin.cl">✉ &nbsp; hola@atlasadmin.cl<small>Escríbanos para solicitar una evaluación</small></a><a class="contact-option" href="https://wa.me/56990916039" target="_blank" rel="noopener">↗ &nbsp; +56 9 9091 6039<small>Conversemos por WhatsApp</small></a></div>
+  </section>
+  <footer class="site-footer"><span>© 2026 Atlas Administración</span><span>Construimos comunidades vibrantes.</span></footer>
+  <script>
+    const nav=document.querySelector('.nav');
+    const toggle=document.querySelector('.menu-toggle');
+    toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?'Cerrar menú':'Abrir menú')});
+    nav.querySelectorAll('.links a').forEach(link=>link.addEventListener('click',()=>{nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');toggle.setAttribute('aria-label','Abrir menú')}));
+    const videos=document.querySelectorAll('video');
+    const playVideos=()=>videos.forEach(video=>{video.muted=true;const attempt=video.play();if(attempt?.catch)attempt.catch(()=>{})});
+    playVideos();setInterval(playVideos,1000);
+    document.addEventListener('click',playVideos,{once:true});
+    document.addEventListener('touchstart',playVideos,{once:true,passive:true});
+  </script>
 </body>
 </html>
